@@ -1,0 +1,26 @@
+Peyvo
+Copyright 2026 Eiris (Pseudonym)
+
+Dieses Produkt steht unter der Apache License 2.0 (siehe LICENSE).
+
+Bei jeder Weitergabe, Veränderung oder Veröffentlichung (auch als
+gehosteter Dienst) muss dieser Hinweis erhalten bleiben und erkennbar
+sein, dass das Projekt auf Peyvo von Eiris beruht.
+
+Der Name "Peyvo" und das Peyvo-Logo (assets/logo*.svg, assets/favicon.svg,
+assets/icons/) sind nicht Teil der Lizenz
+(Apache 2.0, Abschnitt 6). Veränderte Versionen müssen unter einem
+eigenen, nicht verwechselbaren Namen veröffentlicht werden und dürfen
+nicht so wirken, als wären sie das Originalprojekt. Erlaubt ist der
+Hinweis "basiert auf Peyvo".
+
+----------------------------------------------------------------------
+Enthaltene Software anderer Projekte (assets/vendor/):
+
+pdf.js            – Copyright Mozilla Foundation – Apache License 2.0
+Tesseract.js      – Copyright Jerome Wu und Mitwirkende – Apache License 2.0
+Tesseract (Core)  – Copyright Google / Tesseract-Projekt – Apache License 2.0
+Tesseract-Sprachdaten (tessdata) – Apache License 2.0
+JSZip             – Copyright Stuart Knightley und Mitwirkende – MIT oder GPLv3
+
+Die Lizenztexte liegen jeweils im Ordner der Bibliothek.

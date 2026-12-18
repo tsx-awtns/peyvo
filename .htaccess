@@ -1,0 +1,32 @@
+# Peyvo – Apache-Einstellungen
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_mime.c>
+  AddType text/javascript .mjs
+  AddType application/wasm .wasm
+</IfModule>
+
+# Sprachdaten der Texterkennung sind schon gepackt – nicht nochmal als gzip ausliefern
+<FilesMatch "\.traineddata\.gz$">
+  <IfModule mod_mime.c>
+    RemoveEncoding .gz
+    RemoveType .gz
+  </IfModule>
+  ForceType application/octet-stream
+  <IfModule mod_headers.c>
+    Header unset Content-Encoding
+  </IfModule>
+</FilesMatch>
+
+# interne Ordner und Dateien sperren
+<IfModule mod_alias.c>
+  RedirectMatch 404 /(inc|data)(/|$)
+  RedirectMatch 404 /\.(?!well-known)
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|mjs|css|wasm|gz|bcmap|pfb|ttf)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>

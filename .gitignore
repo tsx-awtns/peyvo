@@ -1,0 +1,11 @@
+# Nutzerdaten
+/data/*
+!/data/.htaccess
+!/data/index.html
+
+# eigene Einstellungen
+/inc/config.local.php
+
+.DS_Store
+Thumbs.db
+*.tmp
